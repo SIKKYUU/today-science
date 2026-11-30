@@ -375,3 +375,45 @@ body {
 .preview-read { border: 1.5px solid var(--ink); background: var(--ink); color: #fff; }       /* [기사 읽기]: 잉크 파랑 */
 .preview-close { border: 1px solid var(--border); background: #fff; color: var(--text); }    /* [닫기] */
 .preview-actions button:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+
+/* ==== 저장 탭 맨 아래: 알림 켜기 ==== */
+.push { margin: 32px 0 0; padding-top: 10px; border-top: 1px dashed var(--border); font-size: 13px; color: var(--sub); }
+.push-line { margin: 0; min-height: 44px; display: flex; align-items: center; flex-wrap: wrap; gap: 4px; }
+.push-btn, .push-link {                   /* 글자만 있는 버튼 (누르는 영역 44px) */
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.push-link { font-weight: 500; text-decoration: underline; }
+.push-on { color: var(--ink); font-weight: 700; }
+.push-note { margin: 4px 0 6px; font-size: 12px; line-height: 1.6; }
+.push-code {                               /* 구독 정보 (복사용) */
+  display: block;
+  width: 100%;
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #fff;
+  font-family: var(--mono);
+  font-size: 11px;
+  line-height: 1.5;
+  word-break: break-all;
+  resize: none;
+}
+.push-copy {
+  margin: 8px 8px 0 0;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1.5px solid var(--ink);
+  border-radius: var(--radius);
+  background: var(--ink);
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}

@@ -405,6 +405,107 @@ function articleCard(article, date, index) {
   return card;
 }
 
+// ==== 푸시 알림 (저장 탭 맨 아래 "🔔 알림 켜기") ====
+// VAPID "공개" 키. 공개 키는 앱 코드에 넣어도 안전하다(비공개 키는 GitHub Secrets에만 있다).
+// 비어 있으면 "알림 준비 중"으로 보인다. 키를 넣거나 바꾸면 sw.js의 VERSION도 올린다.
+const VAPID_PUBLIC_KEY = "";
+
+// 이 화면에서 푸시 알림을 쓸 수 있는지 (아이폰은 홈 화면에 추가한 앱에서만 된다)
+function pushSupported() {
+  return "serviceWorker" in navigator && "PushManager" in window && "Notification" in window;
+}
+
+// base64url 글자 키 → 바이트 (pushManager.subscribe가 받는 모양)
+function keyToBytes(base64url) {
+  const padded = (base64url + "===".slice((base64url.length + 3) % 4)).replace(/-/g, "+").replace(/_/g, "/");
+  return Uint8Array.from(atob(padded), (char) => char.charCodeAt(0));
+}
+
+// 알림 켜기 줄
+function pushRow() {
+  const box = el("section", "", { class: "push" });
+  const line = el("p", "", { class: "push-line" });
+  const detail = el("div", "", { class: "push-detail" });
+  box.append(line, detail);
+
+  if (!pushSupported()) {
+    line.textContent = "🔔 이 화면에서는 알림을 쓸 수 없어요 (아이폰은 홈 화면에 추가한 앱에서만 돼요)";
+    return box;
+  }
+  if (!VAPID_PUBLIC_KEY) {
+    line.textContent = "🔔 알림 준비 중이에요";
+    return box;
+  }
+
+  // 구독 정보를 보여주고 [복사] 버튼을 단다 (이 정보는 GitHub Secrets의 PUSH_SUBSCRIPTION에 넣는다)
+  const showSubscription = (subscription) => {
+    const text = JSON.stringify(subscription);
+    const area = el("textarea", "", { class: "push-code", readonly: "", rows: "4", "aria-label": "알림 구독 정보" });
+    area.value = text;
+    const status = el("span", "", { class: "push-note", role: "status" });
+    const copy = el("button", "복사", { class: "push-copy", type: "button" });
+    copy.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(text);
+      } catch (error) {
+        area.select();                     // 클립보드를 못 쓰면 직접 선택해서 복사
+        document.execCommand("copy");
+      }
+      status.textContent = "복사했어요. GitHub Secrets의 PUSH_SUBSCRIPTION에 붙여 넣어주세요.";
+    });
+    detail.replaceChildren(
+      el("p", "아래 구독 정보를 복사해서 GitHub에 넣어주세요. 다른 사람에게는 보여주지 마세요.", { class: "push-note" }),
+      area, copy, status,
+    );
+  };
+
+  // 켜진 상태: "알림 켜짐 · 구독 정보 보기"
+  const setOn = (subscription) => {
+    const again = el("button", "구독 정보 보기", { class: "push-link", type: "button" });
+    again.addEventListener("click", () => showSubscription(subscription));
+    line.replaceChildren(el("span", "🔔 알림 켜짐", { class: "push-on" }), " · ", again);
+  };
+
+  // 꺼진 상태: [🔔 알림 켜기] → 허락 묻기 → 구독 → 구독 정보 보여주기
+  const setOff = () => {
+    const button = el("button", "🔔 알림 켜기", { class: "push-btn", type: "button" });
+    button.addEventListener("click", async () => {
+      try {
+        const permission = await Notification.requestPermission();   // 누른 순간 바로 물어야 아이폰이 허락 창을 띄운다
+        if (permission !== "granted") {
+          detail.replaceChildren(el("p", "알림이 허락되지 않았어요. 아이폰 설정 > 알림 > 오늘 과학에서 켤 수 있어요.", { class: "push-note" }));
+          return;
+        }
+        const registration = await navigator.serviceWorker.ready;
+        const subscription = (await registration.pushManager.getSubscription())
+          || (await registration.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: keyToBytes(VAPID_PUBLIC_KEY) }));
+        setOn(subscription);
+        showSubscription(subscription);
+      } catch (error) {
+        detail.replaceChildren(el("p", `알림을 켜지 못했어요 (${error.name || "오류"}).`, { class: "push-note" }));
+      }
+    });
+    line.replaceChildren(button);
+  };
+
+  setOff();
+  // 이미 켜져 있으면 "알림 켜짐"으로 바꾼다
+  navigator.serviceWorker.ready
+    .then((registration) => registration.pushManager.getSubscription())
+    .then((subscription) => { if (subscription && Notification.permission === "granted") setOn(subscription); })
+    .catch(() => {});
+  return box;
+}
+
+// 알림을 눌렀는데 앱이 이미 열려 있으면, 서비스 워커가 보낸 주소(그날 판)로 옮긴다
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.addEventListener("message", (event) => {
+    if (event.data && event.data.type === "open" && event.data.url) {
+      location.hash = new URL(event.data.url).hash;
+    }
+  });
+}
+
 // ==== 하단 탭 ====
 const TABS = [["today", "오늘"], ["all", "모아보기"], ["saved", "저장"]];
 function buildTabBar() {
@@ -560,6 +661,11 @@ function fieldChips(kind) {
 
 // kind = "all"(모아보기) 또는 "saved"(저장)
 function renderCollection(kind, groups) {
+  renderCollectionBody(kind, groups);
+  if (kind === "saved") app.append(pushRow());   // 저장 탭 맨 아래: 알림 켜기
+}
+
+function renderCollectionBody(kind, groups) {
   app.replaceChildren();
   // 날짜별 기사들을 한 줄로 펼친다 (최신 날짜부터)
   let items = [];
