@@ -127,6 +127,9 @@ jobs:
           NEWS_DATE: ${{ needs.prepare.outputs.date }}
         run: python fetch_all.py "$NEWS_DATE"
 
+      - name: 지난 기사 목록 만들기 (연관 기사 링크용)
+        run: python scripts/build_archive.py
+
       - name: Claude가 뉴스 만들기
         uses: anthropics/claude-code-action@v1
         timeout-minutes: 55
@@ -154,11 +157,13 @@ jobs:
             ## 발행 모드(publish)일 때
             1. CLAUDE.md 편집 지침(평일판) 또는 주말판 규칙대로 10개를 고르고, 원문을 읽고, 쓴다.
             2. CLAUDE.md "더 볼거리" 규칙대로 more_only가 true인 후보에서 6개(한 사이트 최대 3개)를 제목만 보고 고른다(본문은 읽지 않는다).
-            3. data/news_${{ needs.prepare.outputs.date }}.json에 "저장 형식"대로 { "articles": [기사 10개], "more": [더 볼거리 6개] } 형태로 저장한다.
-            4. data/index.json은 고치지 않는다. 워크플로가 검사 단계에서 업데이트한다.
-            5. CLAUDE.md "오늘 뉴스 발행해줘"에서 보여줄 내용(고른 10개 제목, 더 볼거리 6개 제목, 버린 기사와 이유, 기사별 검수 메모)을
+            3. CLAUDE.md "연관된 지난 기사 링크" 규칙대로, 정말 이어지는 지난 기사가 있을 때만 본문 문장 속에 [[문구|기사 id]] 링크를 넣는다(기사당 최대 3개).
+               지난 기사는 data/archive_index.json(워크플로가 방금 만든 목록)만 보고 고른다. 링크를 고르려고 지난 news 파일 전문을 열지 않는다.
+            4. data/news_${{ needs.prepare.outputs.date }}.json에 "저장 형식"대로 { "articles": [기사 10개], "more": [더 볼거리 6개] } 형태로 저장한다.
+            5. data/index.json과 data/archive_index.json은 고치지 않는다. 워크플로가 검사 단계에서 업데이트한다.
+            6. CLAUDE.md "오늘 뉴스 발행해줘"에서 보여줄 내용(고른 10개 제목, 더 볼거리 6개 제목, 넣은 지난 기사 링크, 버린 기사와 이유, 기사별 검수 메모)을
                review/${{ needs.prepare.outputs.date }}.md 파일에 마크다운으로 저장한다.
-            6. git 명령, 커밋, push는 하지 않는다. 워크플로가 검사 후 커밋한다.
+            7. git 명령, 커밋, push는 하지 않는다. 워크플로가 검사 후 커밋한다.
 
             ## 시험 모드(test)일 때
             - 기사를 쓰지 않고, data/ 폴더의 파일을 만들거나 고치지 않는다.
@@ -208,6 +213,10 @@ jobs:
           MODE: ${{ needs.prepare.outputs.mode }}
           EDITION: ${{ needs.prepare.outputs.edition }}
         run: python scripts/check_news.py "$NEWS_DATE" "$MODE" "$EDITION"
+
+      - name: 지난 기사 목록 다시 만들기 (오늘 기사 포함)
+        if: needs.prepare.outputs.mode == 'publish'
+        run: python scripts/build_archive.py
 
       - name: 커밋하고 push
         env:

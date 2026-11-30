@@ -221,6 +221,101 @@ function link(text, href) {
   return el("a", text, { href, target: "_blank", rel: "noopener noreferrer" });
 }
 
+// ==== 본문 속 "연관된 지난 기사" 링크 ====
+// 본문에는 [[링크 문구|기사 id]] 모양으로 들어 있다. 예: [[지난주 블랙홀 소식|2026-11-25-1]]
+const RELATED = /\[\[([^\[\]|]+)\|(\d{4}-\d{2}-\d{2})-(\d+)\]\]/g;
+// 미리보기 카드의 [기사 읽기]로 기사에 들어가는 중인지 (뒤로 가기를 "이전 기사"로 바꾸려고)
+let pendingPreviewNav = false;
+// 지금 떠 있는 미리보기 카드 { overlay, opener }
+let preview = null;
+
+// 글 속의 링크 표시를 주황색 링크로 바꿔, 화면에 붙일 조각을 만든다 (나머지 글자는 그대로)
+function richText(text) {
+  const piece = document.createDocumentFragment();
+  let last = 0;
+  for (const match of text.matchAll(RELATED)) {
+    const [whole, label, date, number] = match;
+    piece.append(text.slice(last, match.index));                  // 링크 앞 글자
+    // href는 앱 안 주소라 바깥 사이트로 나가지 않는다 (누르면 바로 가지 않고 미리보기부터)
+    const anchor = el("a", label, { class: "rel-link", href: `#${date}/article-${Number(number) - 1}` });
+    anchor.addEventListener("click", (event) => {
+      event.preventDefault();
+      openPreview(date, `${date}-${number}`, anchor);
+    });
+    piece.append(anchor);
+    last = match.index + whole.length;
+  }
+  piece.append(text.slice(last));                                 // 마지막 링크 뒤 글자
+  return piece;
+}
+
+// id로 기사를 찾는다 (id가 없는 예전 파일은 "날짜-순번"의 순번으로 찾는다)
+async function findArticle(date, id) {
+  const news = await loadNews(date);
+  if (!news) return null;
+  let index = news.articles.findIndex((article) => article.id === id);
+  if (index < 0) {
+    const position = Number(id.split("-").pop()) - 1;
+    if (news.articles[position]) index = position;
+  }
+  return index < 0 ? null : { index, article: news.articles[index] };
+}
+
+// 미리보기 카드 닫기 (focusBack: 링크로 초점을 되돌릴지)
+function closePreview(focusBack = true) {
+  if (!preview) return;
+  const { overlay, opener } = preview;
+  preview = null;
+  overlay.remove();
+  document.removeEventListener("keydown", onPreviewKey);
+  if (focusBack && opener && opener.isConnected) opener.focus();
+}
+// Esc 키로 닫기
+function onPreviewKey(event) {
+  if (event.key === "Escape") closePreview();
+}
+
+// 미리보기 카드 열기: 날짜 · 분야 / 제목 / 한 줄 요약 / [기사 읽기] [닫기]
+async function openPreview(date, id, opener) {
+  closePreview(false);
+  const found = await findArticle(date, id);
+  closePreview(false);   // 기다리는 사이 다른 링크를 또 눌렀어도 카드는 하나만
+  const overlay = el("div", "", { class: "preview-overlay" });
+  const card = el("div", "", { class: "preview", role: "dialog", "aria-modal": "true", "aria-label": "지난 기사 미리보기" });
+  const actions = el("div", "", { class: "preview-actions" });
+  if (found) {
+    const { index, article } = found;
+    // 날짜 · 분야 (코드체)
+    const meta = el("p", "", { class: "mono preview-meta", "data-field": article.field });
+    meta.append(`${dayHeader(date)} · `, el("span", FIELD_LABELS[article.field] || article.field, { class: "field" }));
+    card.append(meta);
+    card.append(el("h2", article.title, { class: "preview-title" }));      // 제목
+    card.append(el("p", article.one_line, { class: "preview-oneline" }));  // 한 줄 요약
+    // [기사 읽기]: 앱 안에서 그 날짜의 그 기사로 이동
+    const read = el("button", "기사 읽기", { class: "preview-read", type: "button" });
+    read.addEventListener("click", () => {
+      closePreview(false);
+      pendingPreviewNav = true;
+      location.hash = `${date}/article-${index}`;
+    });
+    actions.append(read);
+  } else {
+    // 오프라인인데 그 날짜를 저장해 두지 않았을 때 등
+    card.append(el("p", "이 기사를 불러오지 못했어요. 인터넷 연결을 확인해주세요.", { class: "preview-oneline" }));
+  }
+  const close = el("button", "닫기", { class: "preview-close", type: "button" });
+  close.addEventListener("click", () => closePreview());
+  actions.append(close);
+  card.append(actions);
+  overlay.append(card);
+  // 카드 바깥(어두운 곳)을 누르면 닫는다
+  overlay.addEventListener("click", (event) => { if (event.target === overlay) closePreview(); });
+  document.body.append(overlay);
+  preview = { overlay, opener };
+  document.addEventListener("keydown", onPreviewKey);
+  actions.querySelector("button").focus();   // 첫 버튼에 초점 (키보드·화면낭독기용)
+}
+
 // 코드체 라벨을 만든다. 예: "#01 PHYSICS·SPACE · 3 MIN"
 // before = 분야 앞 글자, after = 분야 뒤 글자
 function metaLabel(article, before, after) {
@@ -518,7 +613,7 @@ function pointItem(text) {
   }
   item.append(el("span", emoji, { class: "emoji" }));  // 맨 앞: 이모지
   const body = el("span");                             // 뒤: 굵은 라벨 + 설명
-  body.append(el("b", label), text.slice(cut + 2));
+  body.append(el("b", label), richText(text.slice(cut + 2)));   // 설명 속 지난 기사 링크도 살린다
   item.append(body);
   return item;
 }
@@ -536,26 +631,29 @@ function renderBody(body) {
       parts.push(list);
     } else {
       // 그 밖의 덩어리는 문단 하나로 만든다
-      parts.push(el("p", block));
+      const paragraph = el("p");
+      paragraph.append(richText(block));   // 문단 속 지난 기사 링크를 살린다
+      parts.push(paragraph);
     }
   }
   return parts;
 }
 
 // ==== 화면 3: 기사 ====
-function renderArticle(date, articles, index) {
+function renderArticle(date, articles, index, viaPreview = false) {
   const article = articles[index];
   // 없는 번호면 그 날짜 목록으로 돌아간다
   if (!article) { location.hash = date; return; }
   markRead(article);   // 기사를 한 번 열면 읽음
   app.replaceChildren();
 
-  // 뒤로 가기 버튼: 들어온 목록 이름을 보여준다
+  // 뒤로 가기 버튼: 지난 기사 링크로 왔으면 "이전 기사", 아니면 들어온 목록 이름을 보여준다
   const fromList = lastList || date;
-  const backText = fromList === "all" ? "← 모아보기" : fromList === "saved" ? "← 저장" : `← ${shortDate(date)}`;
+  const backText = viaPreview ? "← 이전 기사"
+    : fromList === "all" ? "← 모아보기" : fromList === "saved" ? "← 저장" : `← ${shortDate(date)}`;
   const back = el("button", backText, { class: "back", type: "button" });
   back.addEventListener("click", () => {
-    if (openedFromCard) history.back();                        // 카드를 눌러 들어왔으면 그 목록으로 그대로 돌아간다
+    if (viaPreview || openedFromCard) history.back();          // 링크·카드로 들어왔으면 보던 곳으로 그대로 돌아간다
     else location.hash = fromList === "all" || fromList === "saved" ? fromList : date;
   });
   app.append(back);
@@ -579,7 +677,9 @@ function renderArticle(date, articles, index) {
 
   // 큰 썸네일과 도입부
   box.append(thumbnail(article, "thumb-big"));
-  box.append(el("p", article.lead, { class: "lead" }));
+  const lead = el("p", "", { class: "lead" });
+  lead.append(richText(article.lead));     // 도입부 속 지난 기사 링크도 살린다
+  box.append(lead);
 
   // 소제목(Q1, Q2...)과 본문
   article.sections.forEach((section, i) => {
@@ -632,6 +732,7 @@ function renderArticle(date, articles, index) {
 //   #saved                 → 저장 탭
 async function route() {
   const turn = ++routeTurn;                                       // 이번 그리기 순번
+  closePreview(false);                                            // 화면이 바뀌면 떠 있던 미리보기는 닫는다
   const hash = location.hash.replace(/^#/, "");
 
   // 모아보기 / 저장 탭
@@ -671,7 +772,8 @@ async function route() {
     // 기사: 들어온 목록의 탭을 켜 둔다
     setActiveTab(tabOf(lastList));
     if (!news) renderMissing(date);
-    else renderArticle(date, news.articles, index);
+    else renderArticle(date, news.articles, index, pendingPreviewNav);
+    pendingPreviewNav = false;
     lastWasArticle = true;
   }
 }

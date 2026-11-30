@@ -329,3 +329,49 @@ body {
 .more a { color: var(--text); text-decoration: none; }
 .more a:hover { text-decoration: underline; }
 .more-site { display: block; margin: 2px 0 0 10px; font-size: 11px; color: var(--sub); }  /* 작은 사이트 이름 */
+
+/* ==== 본문 속 "연관된 지난 기사" 링크 ==== */
+/* 글자만 주황색 + 살짝 굵게. 밑줄·형광펜·아이콘 없음 */
+.rel-link { color: #D9480F; font-weight: 500; text-decoration: none; cursor: pointer; }
+.rel-link:focus-visible { outline: 2px solid #D9480F; outline-offset: 1px; border-radius: var(--radius); }
+
+/* ==== 지난 기사 미리보기 카드 ==== */
+/* 화면 전체를 살짝 어둡게 덮고, 가운데에 카드를 띄운다 */
+.preview-overlay {
+  position: fixed;
+  inset: 0;                               /* 화면 전체 */
+  z-index: 20;                            /* 하단 탭보다 위 */
+  display: flex;
+  align-items: center;                    /* 세로 가운데 */
+  justify-content: center;                /* 가로 가운데 */
+  /* 아이폰 노치·홈 막대를 피하고, 양옆 16px 여백 */
+  padding: calc(16px + env(safe-area-inset-top)) calc(16px + env(safe-area-inset-right))
+           calc(16px + env(safe-area-inset-bottom)) calc(16px + env(safe-area-inset-left));
+  background: rgba(27, 31, 42, 0.35);     /* 반투명 어두운 막 */
+}
+.preview {
+  width: 100%;
+  max-width: 408px;                       /* 내용 폭(440px)에서 양옆 여백을 뺀 크기 */
+  max-height: 100%;                       /* 화면보다 크면 */
+  overflow-y: auto;                       /* 카드 안에서 스크롤 */
+  padding: 18px 18px 16px;
+  background: #fff;                       /* 흰 종이 */
+  border: 1.5px solid var(--text);        /* 실험노트의 검은 테두리 (그림자 없음) */
+  border-radius: var(--radius);
+}
+.preview-meta { margin: 0 0 6px; }        /* "11.25 WED · BIO·MED" */
+.preview-title { margin: 0 0 6px; font-size: 18px; font-weight: 700; line-height: 1.45; }
+.preview-oneline { margin: 0; font-size: 14px; line-height: 1.6; color: var(--sub); }
+.preview-actions { display: flex; gap: 8px; margin-top: 16px; }
+.preview-actions button {
+  flex: 1;                                /* 두 버튼 같은 폭 */
+  min-height: 44px;                       /* 누르기 쉬운 높이 */
+  border-radius: var(--radius);
+  font-family: var(--sans);
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.preview-read { border: 1.5px solid var(--ink); background: var(--ink); color: #fff; }       /* [기사 읽기]: 잉크 파랑 */
+.preview-close { border: 1px solid var(--border); background: #fff; color: var(--text); }    /* [닫기] */
+.preview-actions button:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
