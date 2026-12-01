@@ -1,0 +1,198 @@
+{
+  "articles": [
+    {
+      "id": "2026-12-01-1",
+      "title": "민간 로켓 '세빛', 두 번째 도전 끝에 고도 28.6㎞까지 날았다고? 🚀🇰🇷",
+      "field": "물리·우주",
+      "lead": "민간 우주발사체 기업 이노스페이스가 11월 30일 오전 3시(한국 시간), 브라질 알칸타라 발사센터에서 준궤도 로켓 '세빛'의 두 번째 시험비행에 성공했어요. 세빛은 약 66초간 엔진이 정상 작동하며 최대 고도 28.6㎞에 올랐고, 발사 지점에서 90.7㎞ 떨어진 바다에 계획대로 떨어졌어요. 지난 8월 첫 시험비행이 중단된 지 3개월여 만에 원인을 고쳐 재도전한 결과라는 점에서 주목받아요.",
+      "sections": [
+        {
+          "heading": "무슨 일이야? 🔥",
+          "body": "세빛은 길이 8.7m, 지름 0.7m의 1단형 로켓이에요. 4t급 하이브리드 엔진을 달았고, 이번에는 발사 후 계획된 궤적을 따라 비행한 뒤 해상 안전구역에 낙하했어요.\n\n지난 8월 첫 시험비행에서는 예정된 비행 궤적을 벗어나 임무가 일찍 끝났어요. 이노스페이스는 자체 원인 분석과 브라질 항공사고조사 및 예방센터(CENIPA)의 조사 결과를 토대로 엔진 추력을 3t급에서 4t급으로 높이고 비행제어 알고리즘을 다시 설계했다고 해요."
+        },
+        {
+          "heading": "준궤도 로켓이 뭐야? 🛰️",
+          "body": "위성을 지구 궤도에 올리는 발사체와 달리, 세빛은 고도 100㎞ 이하에서 기술 실증과 과학연구 등을 하도록 만든 로켓이에요. 이번 비행 고도(28.6㎞)는 그 범위 안에서 기체의 비행 성능을 확인한 단계예요."
+        },
+        {
+          "heading": "앞으로 어떻게 될까? 🔭",
+          "body": "김수종 이노스페이스 대표는 \"이번 시험비행은 세빛의 안정적 비행 성능과 발사운용 역량을 검증하고, 준궤도 발사 서비스 사업화에 필요한 기술적 기반을 강화하는 계기가 됐다\"고 말했어요.\n\n회사는 축적한 비행 데이터로 발사 신뢰성을 높이고, 고객 임무에 필요한 서비스 체계를 구체화하며 국내외 잠재 고객을 찾아 사업 협력을 넓혀 가겠다고 밝혔어요. 아직은 사업화를 위한 준비 단계라는 얘기예요."
+        }
+      ],
+      "one_line": "엔진 추력을 3t급에서 4t급으로 높여 재도전했어요",
+      "image": "https://biz.chosun.com/resizer/v2/6LQCHSRGRJDDLBMDDHVI6LFXIM.jpg?auth=563c4d3e573d95ece75d3359734a90780cc723c1269b840a0a44a9ff55a2ee58&width=1200&height=630&smart=true",
+      "emoji": "🚀",
+      "source_site": "조선비즈",
+      "original_title": "이노스페이스 ‘세빛’, 재도전 끝 시험비행 성공… 고도 28.6㎞ 도달",
+      "link": "https://biz.chosun.com/science-chosun/science/2026/11/30/SGDL5X5BDBDVZBONN72CARUQQU/",
+      "notes": [],
+      "sources": [],
+      "type": "daily",
+      "read_minutes": 2
+    },
+    {
+      "id": "2026-12-01-2",
+      "title": "우주에서 로봇이 금속을 직접 용접한다고? 달 기지 짓는 기술 시험 🤖🔥",
+      "field": "물리·우주",
+      "lead": "미국 록히드마틴은 우주 로봇 용접 실험 장비 '조인스(JOINS)'가 11월 30일 오전 0시 47분(한국 시간) 스페이스X 팰컨9에 실려 발사됐다고 밝혔어요. 조인스는 12월 1일 오후 4시 35분쯤 국제우주정거장(ISS)에 도착할 예정이고, 장비를 우주 환경에 직접 노출한 채 로봇 용접을 시험하는 건 세계 최초라고 해요. 실용화되면 달 표면에 통신탑 같은 시설을 짓고 우주에서 대형 망원경을 만드는 데 쓰일 전망이에요.",
+      "sections": [
+        {
+          "heading": "왜 우주에서 용접하려고 해? 🧰",
+          "body": "지금은 우주망원경이나 대형 안테나를 만들 때 발사체의 화물 공간 크기를 고려해야 해요. 안 들어가는 구조물은 접었다 펴도록 설계하거나, 여러 번 나눠 쏘아 올려 우주에서 조립해야 하고요.\n\n우주에서 용접할 수 있으면 구조물의 크기와 모양을 설계할 때 제약이 줄고, 기존 우주선이나 시설을 고쳐 수명을 늘리는 것도 가능해져요."
+        },
+        {
+          "heading": "뭐가 그렇게 어려워? 🌀",
+          "body": "같은 금속을 같은 조건으로 용접해도 우주에서는 접합 부위의 모양과 강도가 지구와 달라질 수 있어요. 중력이 거의 없으면 대류가 약해지고 표면장력의 영향이 상대적으로 커지고, 진공에서는 공기를 통한 열전달이 없어 금속이 식는 과정도 달라질 수 있거든요.\n\n시도는 1969년 소련 소유즈 6호에서 시작됐고, 1973년 미국 스카이랩, 1984년 소련 우주비행사의 우주 유영 용접으로 이어졌어요. 최근에는 사람 대신 기계가 하는 방식이 개발되고 있어요."
+        },
+        {
+          "heading": "어떤 실험을 해? 🔬",
+          "body": "실험은 ISS의 비숍 에어록에서 진행돼요. 진공에 노출한 상태에서 알루미늄과 스테인리스강을 용접하고, 카메라로 관찰한 데이터를 미국 휴스턴 관제센터로 보내요.\n\n- 레이저 용접 💡: 강한 레이저 빛을 좁은 부위에 모아 금속을 녹여 붙이는 방식이에요. 주변에 가는 열이 적어 얇은 금속이나 정밀 부품에 유리해요.\n- 마찰교반용접 🌪️: 빠르게 회전하는 공구를 맞닿은 부분에 밀어 넣어 마찰열로 부드러워진 금속을 섞어 붙여요. 녹이지 않아 균열이나 변형을 줄일 수 있어요.\n\n두 방식 시험은 내년 3월 예정이에요. 용접한 시편은 수개월 뒤 지구로 가져와 정밀 분석해, 우주에서 원격으로 본 결과와 비교해요."
+        },
+        {
+          "heading": "앞으로 어떻게 될까? 🌙",
+          "body": "NASA는 개발에 910만달러(약 122억원)를 지원했어요. 록히드마틴은 이 데이터를 NASA와 함께 추진하는 우주 구조물 로봇 조립 기술 사업 '스트라토스(STRATOS)'에도 쓸 계획이고, 케빈 아우 부사장은 지속 가능한 달 기지 건설을 위한 후속 기술의 발판이 될 거라고 설명했어요."
+        }
+      ],
+      "one_line": "알루미늄·스테인리스강 용접을 우주 진공에서 시험해요",
+      "image": "https://biz.chosun.com/resizer/v2/7S6NIEEJB5GXDCXN22SXWZ5SF4.jpg?auth=6f485fcb818bc6e58cd53fc6d99f114fa19b536a517107e828c0a176a20b86c9&width=1200&height=630&smart=true",
+      "emoji": "🛠️",
+      "source_site": "조선비즈",
+      "original_title": "달에 통신탑 세우고 우주서 망원경 제작한다… 美, 로봇 용접 장비 발사",
+      "link": "https://biz.chosun.com/science-chosun/science/2026/11/30/ABV6IXLPZBA5NOYQRVTBZVYVHI/",
+      "notes": [],
+      "sources": [],
+      "type": "daily",
+      "read_minutes": 2
+    },
+    {
+      "id": "2026-12-01-3",
+      "title": "'최후의 항생제'도 안 듣던 대장균, 세균 잡아먹는 세균과 함께 쓰니 6시간 만에 560만분의 1로? 🦠⚔️",
+      "field": "생명·의학",
+      "lead": "로버트 미첼 유니스트 생명과학과 교수 연구진은 저농도 항생제 콜리스틴과 포식성 세균 '델로비브리오 박테리오보루스 HD100'을 함께 써서 콜리스틴 내성 대장균을 제거하는 효과를 확인했다고 11월 30일 밝혔어요. 6시간 뒤 살아 있는 대장균 수가 무처리군의 약 560만분의 1로 줄었고, 24시간 뒤에는 검출한계 미만으로 떨어졌어요. 연구진은 다제내성균 감염 치료에 활용될 것으로 기대한다고 말했어요.",
+      "sections": [
+        {
+          "heading": "콜리스틴이 뭐야? 💊",
+          "body": "다른 항생제가 잘 듣지 않는 그람음성균 감염에 쓰는 '최후의 항생제' 중 하나예요. 세균의 외피를 손상시켜 죽이는 방식인데, 대장균이 MCR-1 단백질을 만들면 외피 성분이 바뀌어 콜리스틴이 잘 작동하지 못해요."
+        },
+        {
+          "heading": "어떻게 효과를 낸 거야? 🔍",
+          "body": "콜리스틴이 내성 대장균의 외피를 약하게 만들면, 다른 세균을 잡아먹는 포식성 세균이 그 틈으로 침투하기 쉬워진다는 원리예요. 형광 염료 실험에서 콜리스틴을 처리한 대장균의 외막 투과성이 높아졌고, 살균력이 약한 외피 교란 물질을 써도 비슷한 효과가 나타났어요.\n\n이 효과는 콜리스틴을 대장균 성장을 억제하는 최소 농도의 4분의 1만 써도 나타났어요."
+        },
+        {
+          "heading": "동물 실험에서도 통했어? 🐛",
+          "body": "내성 대장균에 감염시킨 큰밀랍나방 유충에 두 가지를 함께 주입하자 감염 3일째 생존율이 50%였어요. 아무것도 처리하지 않은 유충은 모두 죽었고, 콜리스틴 또는 포식성 세균만 단독으로 쓴 경우 생존율은 각각 8.3%, 16.7%에 그쳤어요.\n\n폐렴간균 등 다른 그람음성균을 배양한 실험에서도 병용 효과가 확인됐다고 해요."
+        },
+        {
+          "heading": "앞으로 어떻게 될까? 🧪",
+          "body": "연구 결과는 국제 학술지 'npj 항균제와 내성'에 지난 10월 실렸어요. 다만 지금까지는 배양 실험과 나방 유충 실험 단계라, 사람 치료로 이어지려면 추가 검증이 필요해요. 항생제를 적게 쓰면서 내성균을 잡을 수 있다는 가능성을 보여 준 연구예요."
+        }
+      ],
+      "one_line": "콜리스틴 농도를 4분의 1로 낮춰도 효과가 있었어요",
+      "image": "https://biz.chosun.com/resizer/v2/ISX4WPZD5NF5XCR7GUFCR36GDA.png?auth=174d62a75a416ad039cbb34163998c5687c5005f57fbb47484f8be780ba8e3d2&width=1200&height=630&smart=true",
+      "emoji": "🦠",
+      "source_site": "조선비즈",
+      "original_title": "항생제·포식성 세균 함께 쓰니… 6시간 만에 내성 대장균 급감",
+      "link": "https://biz.chosun.com/science-chosun/science/2026/11/30/ADOXM2WAKZESJOM6UUK5MTQOQE/",
+      "notes": [],
+      "sources": [],
+      "type": "daily",
+      "read_minutes": 2
+    },
+    {
+      "id": "2026-12-01-4",
+      "title": "일본 '유전자 조작 군견' 소동, 생명공학을 전쟁에 어디까지 써도 될까? 🐕🧬",
+      "field": "생명·의학",
+      "lead": "일본에서 정부가 유전자를 조작한 군용 개를 만들려 한다는 의혹이 제기돼 소동이 일었어요. 지난 5일 고이즈미 신지로 방위상은 참의원 위원회에서 \"전혀 생각하고 있지 않다\"고 부인했고, 일본 산케이신문과 SCMP 등도 의혹 자체는 사실이 아닌 것으로 정리됐다고 보도했어요. 하지만 이를 계기로 생명공학 기술을 군사 목적에 어디까지 쓸 수 있느냐는 논쟁이 이어지고 있어요.",
+      "sections": [
+        {
+          "heading": "어쩌다 논란이 됐어? 📸",
+          "body": "시작은 지난해 12월 고이즈미 방위상이 미국 방산기업 안두릴 공동 창업자 팔머 럭키와 악수하는 사진이었어요. 럭키는 군용·경찰용 개를 유전자 편집과 복제로 길러내겠다는 미국 스타트업 '워하운드'를 구상한 인물로 꼽혀요. 지난 10월 일본 가수 사카모토 미우가 이 사진을 SNS에 공유하며 논란이 커졌어요."
+        },
+        {
+          "heading": "워하운드는 뭘 하려는 거야? 🐶",
+          "body": "텍사스에 있는 워하운드는 아직 개 한 마리 태어나지 않았지만 기업 가치가 12억달러(약 1조6000억원)로 평가돼요. 우수한 군견을 복제하고, 질병과 관련된 유전자를 편집해 낳은 뒤 생후 2주부터 훈련시키겠다는 구상이에요. 회사는 미군 군견 세포를 배양해 고관절 이형성증과 근위축을 막는 방향으로 유전자를 편집하고 있다고 밝혔고, 첫 강아지는 2027년에 태어날 전망이에요.\n\n중국에서는 2017년 시노진이 유전자 조작을 거친 복제 비글을 발표했고, 2019년 베이징 경찰견 기지에는 복제견 6마리가 배치됐어요."
+        },
+        {
+          "heading": "무엇이 우려돼? ⚖️",
+          "body": "앨타 채로 미국 위스콘신대 교수는 \"동물 복지 위험을 신중히 따져야 하고, 태어난 개들에 대해 평생에 걸친 책임을 져야 한다\"고 했어요. 동물권 단체 페타는 이미 로봇개가 전투 지역에 투입되고 있다며 개의 유전자를 바꾸려는 발상 자체가 시대에 뒤떨어졌다고 했고요.\n\n질병 유전자를 고치는 것과 건강한 동물을 더 쓸모 있게 바꾸는 것은 다르다는 지적, 편집 과정에서 의도하지 않은 변화가 생길 수 있다는 우려도 나와요."
+        },
+        {
+          "heading": "규제는 어디까지 왔어? 📜",
+          "body": "미국은 식품의약국(FDA)이 동물의 '의도적 유전체 변경'을 규제하지만, 군사·경찰 목적의 동물 개량을 정면으로 다루는 조항은 사실상 없어요. 규제가 기술을 아직 따라잡지 못하고 있다는 뜻이에요."
+        }
+      ],
+      "one_line": "의혹은 사실 아닌 걸로 정리됐지만 논쟁은 남았어요",
+      "image": "https://biz.chosun.com/resizer/v2/HBTGCYLFMFRTAYJRMZSDCMDEGU.png?auth=2b05d52a2e8468e5363ecb8660d39547cdd29a5d45646d7e81de98d92ab49dd8&width=927&height=486&smart=true",
+      "emoji": "🐕",
+      "source_site": "조선비즈",
+      "original_title": "日 ‘유전자 조작 군견’ 소동에…생명공학, 어디까지 軍에 쓸 수 있나 논란",
+      "link": "https://biz.chosun.com/science-chosun/science/2026/11/30/MQYTONBRHEYGEMRUMU2TGNLCHA/",
+      "notes": [],
+      "sources": [],
+      "type": "daily",
+      "read_minutes": 2
+    },
+    {
+      "id": "2026-12-01-5",
+      "title": "비만약 세마글루타이드, 6~11세 어린이 BMI를 9.4% 낮췄다고? 💉🧒",
+      "field": "생명·의학",
+      "lead": "위고비의 주성분 세마글루타이드가 6세 이상 어린이의 비만 관리에도 효과가 있을 수 있다는 임상시험 결과가 11월 16일 '뉴잉글랜드 저널 오브 메디신'에 실렸어요. 6~11세 비만 어린이 112명이 2년간 주 1회 주사를 맞자 체질량지수(BMI)가 평균 9.4% 줄었어요. 12세 미만은 생활습관 개선 외에 뚜렷한 치료 수단이 없다는 게 전문가들의 설명이에요.",
+      "sections": [
+        {
+          "heading": "어떻게 실험했어? 🔬",
+          "body": "비만 어린이 112명은 매주 세마글루타이드 주사를, 55명은 가짜 약 주사를 맞았고 두 그룹 모두 영양과 운동 지도를 받았어요. 68주 뒤 세마글루타이드 그룹의 BMI는 평균 13.5% 줄었고, 가짜 약 그룹은 2.7% 늘었어요.\n\n2년 뒤에는 각각 평균 9.4% 감소, 8.4% 증가였어요. 허리둘레, 혈압, 중성지방 수치도 줄었고, 세마글루타이드를 맞은 어린이의 3분의 1은 더 이상 비만 기준에 해당하지 않았어요."
+        },
+        {
+          "heading": "부작용은 없어? ⚠️",
+          "body": "구역질, 구토, 설사 같은 소화기 문제가 많이 나타났어요. 연구에 참여하지 않은 바바크 오란디 NYU 랑곤헬스 교수는 이런 부작용 빈도가 성인과 비슷하다고 했어요.\n\n다만, 세마글루타이드 그룹 어린이 절반은 가짜 약 그룹보다 키가 3.3㎝ 이상 덜 컸어요. 조이 스켈턴 웨이크포레스트대 교수는 비만 어린이는 사춘기 전에 더 크는 경향이 있어 원래 성장 궤적으로 돌아간 것일 수 있다고 봤지만, 키에 미치는 장기 영향은 앞으로 확인해야 한다고 했어요."
+        },
+        {
+          "heading": "앞으로 어떻게 될까? 🩺",
+          "body": "미국 FDA는 세마글루타이드를 성인과 12세 이상 청소년에게 승인했어요. 12세 미만에 대한 처방은 아직 적지만 2019년부터 늘고 있고, 2019~2026년 8~11세 2만 명 넘게 이 계열 약(GLP-1 수용체 작용제)을 처방받았어요.\n\n예일대 소아내분비 전문의 미셸 밴 네임은 아이들이 저절로 나아지기를 기다리는 것은 효과적이지 않다며, 안전성 자료가 더 쌓이면 치료가 달라질 수 있다고 했어요. 평생에 걸친 영향을 확인하는 장기 연구가 아직 필요하다는 게 전문가들의 공통된 의견이에요.\n\n성인 비만약을 둘러싼 연구는 앞서 [[AI가 설계한 비만약이 위고비의 10분의 1 용량으로 더 뺐다는 연구|2026-11-27-9]]처럼 계속 나오고 있어요."
+        }
+      ],
+      "one_line": "3분의 1은 더 이상 비만 기준에 해당하지 않았어요",
+      "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/11/112326_SW_GLP1-kids_main.jpg",
+      "emoji": "💉",
+      "source_site": "Science News",
+      "original_title": "Semaglutide could help manage obesity in young children",
+      "link": "https://www.sciencenews.org/article/semaglutide-obesity-young-children-bmi",
+      "notes": [],
+      "sources": [],
+      "type": "daily",
+      "read_minutes": 2
+    }
+  ],
+  "more": [
+    {
+      "site": "동아사이언스",
+      "title": "아마추어 천문학자 \"클로드로 왜소행성 후보 발견\"",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14a242VWRKa2t5M1B6YXJUVXJPNzdTa09pcm1aOUplMlZwM0tQU2loMkZ2d29YZzNFeGd6Rk5HbUphc2NtX0JxSWk2VkMxdy13enFBUA?oc=5"
+    },
+    {
+      "site": "동아사이언스",
+      "title": "수학 이어 물리학도…AI, 고난도 이론물리학 문제 50개 중 49개 해결",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZbGtyenZqOG5sdjFrLUxPUnMwQ1MxYWowU1FFZXlqWE1YbHZEMlRTMDgzMTR3NWxPTHZORmZaT2NxeGNBR3YtUng2bEJmb0dNLTJVdA?oc=5"
+    },
+    {
+      "site": "동아사이언스",
+      "title": "얼리긴 했는데…냉동인간, 왜 못 깨어날까",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDRVhpS2pHS1A0c2Mwc1BWRkhiUUdWVklZQ2tqcXpHTkM2Zk92dUc4UlZuQkxtUUhNeTRVZVlEcktadWR0Z3p6YkhKaTR0SmZkazVGYQ?oc=5"
+    },
+    {
+      "site": "YTN 사이언스",
+      "title": "우간다에서 mRNA 에볼라 백신 임상 착수...아프리카 최초",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZUlFSkNjNE8xLUV5aUNSVnJxM09wdktmNmNyYm5kaEdXWHpEcFYzRVFCRmdfWVNLWXJOYVdTQzNoa1VjZ2U1RTZlUG9fV2JNVEwxYUtfcU1VQkF4bjhBSWUxVGpvOTJQRGpJY3ptLUZtNXpMeWp6WW9GQ0gtYndyOHRvWEpjQkExVmpLRg?oc=5"
+    },
+    {
+      "site": "YTN 사이언스",
+      "title": "오렌지 껍질 속 천연물질 활용...나노 플라스틱 제거",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS21nTlYydC02aW0zM3U4Qm13TWRHZ2RicGl0RTVqNXNxZHRHRTlpMlp4Y3dEOGk0YjdxLU5YSFRMc01hT0dUUzdHaTlESXVpVEVIelBIVFpCaU5RaklnSmItTEh6V2RMZVVJeEZfOTdDb1NiWDA4a2pDVXJXNm9uTkx5Nkt0YjhPYjl1UA?oc=5"
+    },
+    {
+      "site": "YTN 사이언스",
+      "title": "아마존 가뭄 속 희망...생선 뼈로 만든 친환경 정수 필터",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbFJXUUtDbTd4aGRDVTRqUTVPVUs0SnhDNjI5a1pQWGh3dXV2OWYyc0JQcTlOektyU0t4RFh2MTZmZFA2M2tFbVlYdmtEYlQxMmhOa3d5TmF5ZEZLWnpmSlg1Z3Q2bGduWTNpUzMtY1dtVmJ5dkFZemprVjc0bFlHTVVXSGdwdWtXMlVEMUgtYWU4amx1LVE?oc=5"
+    }
+  ]
+}
