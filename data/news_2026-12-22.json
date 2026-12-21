@@ -1,0 +1,150 @@
+{
+  "articles": [
+    {
+      "id": "2026-12-22-1",
+      "type": "daily",
+      "title": "몸속 '좀비 세포'를 사진으로 찍는다고? 암 진단용 PET로 노화 세포 포착 🧟🔬",
+      "field": "생명·의학",
+      "lead": "독일 튀빙겐대병원 등 공동연구팀이 암 진단에 쓰는 PET(양전자방출단층촬영)로 몸속 '좀비 세포'를 찾아내는 기술을 개발해 지난 18일(현지 시각) 국제학술지 '셀'에 발표했어요. 동물 실험에 이어 암 환자 임상시험에서도 노화 세포를 탐지할 수 있는 가능성을 확인했다고 연구팀은 밝혔어요. 노화 세포를 없애는 약을 개발 중인 만큼, 이 약이 필요한 환자를 가려내고 효과를 확인하는 데 쓰일 수 있을 전망이에요.",
+      "sections": [
+        {
+          "heading": "좀비 세포가 뭐야? 🧟",
+          "body": "노화 세포는 나이가 들거나 외부 스트레스를 받아 세포 분열을 멈췄지만, 죽지 않고 남아 있는 세포예요. 주변 조직에 염증을 일으키는 물질을 내보내 조직 기능을 떨어뜨려서 '좀비 세포'라고 불러요.\n\n골다공증·골관절염·근육 손실 같은 노화 현상은 물론 암, 알츠하이머 치매, 파킨슨병 같은 퇴행성 뇌 질환에도 관여한다고 알려져 있어요. 다만 노화 세포는 원래 상처나 질병이 퍼지지 않도록 손상된 세포가 스스로 분열을 멈춘 형태이기도 해요."
+        },
+        {
+          "heading": "어떻게 찾아낸 거야? 🔍",
+          "body": "연구팀은 노화 세포에서 특정 효소(베타-갈락토시다아제)가 활발하게 일한다는 점에 착안했어요. 몸에 주입하면 이 효소가 분해하면서 방사성 성분이 노화 세포 안에 일정 시간 머무르는 추적 물질을 만든 거예요. PET로 이 신호를 찍으면 노화 세포가 모인 곳이 밝게 보여요.\n\n- 생쥐 실험 🐭: 암세포의 노화를 유도한 간암 생쥐의 종양에서 PET 신호가 대조군보다 약 2.2배 강했어요.\n- 암 환자 🧑‍⚕️: 췌장 신경내분비종양 환자는 신호가 강했던 부위에서 노화 세포의 특징을 보이는 단백질이 더 많이 검출됐어요.\n- 임상 2상 중간 분석 📊: 폐암·위식도접합부암·직장암 환자 13명에서도 신호가 강할수록 노화 관련 지표가 높았어요."
+        },
+        {
+          "heading": "어디에 쓰이는데? 💊",
+          "body": "제약업계는 노화 세포를 골라 없애는 치료제를 개발하고 있고, 알츠하이머 치매·관절염·황반변성 등을 대상으로 한 임상시험도 시작됐다고 해요. 그동안은 조직 검사 없이 노화 세포가 얼마나 있는지, 약이 효과가 있는지 알 방법이 없었는데요. 이번 기술은 치료가 필요한 환자를 고르고 치료 효과를 살피는 데 쓰일 수 있어요.\n\n건강한 참가자 대상 임상 1상에서는 이 물질이 부작용을 일으키지 않는다고 연구팀은 밝혔어요."
+        },
+        {
+          "heading": "앞으로 어떻게 될까? 🔭",
+          "body": "다만 나이가 들면서 자연스럽게 쌓이는 노화 세포까지 찾아낼 수 있을지는 추가 검증이 필요해요. 연구팀의 베른트 피클러 교수는 뇌·심장·근육처럼 암이 아닌 조직의 노화 세포도 찾을 수 있는지 평가하고 싶다고 말했어요. 지금은 암 환자를 대상으로 2상 시험이 진행 중이에요."
+        }
+      ],
+      "notes": [
+        {
+          "term": "PET",
+          "desc": "방사성 물질을 붙인 추적 물질을 몸에 넣고, 그 물질이 모이는 곳을 영상으로 보는 검사예요. 암 진단에 많이 써요."
+        }
+      ],
+      "one_line": "암 진단용 PET로 노화 세포 위치 확인",
+      "image": "https://biz.chosun.com/resizer/v2/MNTGMMZQGUZDQMRTMVRGIZBVHA.jpg?auth=e3e62f267023e84aa38944b567d042742f8a476cded94c41ace5b4c0e11fcb27&width=616&height=323&smart=true",
+      "emoji": "🧟",
+      "source_site": "조선비즈",
+      "original_title": "몸속 ‘좀비 세포’ 찾아내는 영상 기술 개발",
+      "link": "https://biz.chosun.com/science-chosun/science/2026/12/21/HAZTQYZRG5TDCNRVGNTDGOLDGE/",
+      "sources": [
+        {
+          "name": "조선비즈 [100세 과학] 좀비 세포 꼼짝 마, PET로 찍었다",
+          "link": "https://biz.chosun.com/science-chosun/science/2026/12/21/PECCOF3GSVBG5NZMNFRIUSKI6Y/"
+        }
+      ],
+      "read_minutes": 2
+    },
+    {
+      "id": "2026-12-22-2",
+      "type": "daily",
+      "title": "미세먼지 예보만 해도 응급 의료비가 연 1000억 원 줄어든다고? 🌫️🏥",
+      "field": "환경·기후",
+      "lead": "삼성서울병원과 한국환경연구원 공동연구팀이 미세먼지 예보가 응급 의료 이용을 줄이고 연간 약 1000억 원의 응급 의료비를 아끼는 효과가 있다는 연구 결과를 21일 밝혔어요. 예보가 발령된 날은 그렇지 않은 날보다 응급 의료 이용이 2% 낮았고, 결과는 국제 학술지 'JAMA 헬스 포럼'에 실렸어요. 특히 저소득층에서 효과가 더 컸다는 점이 눈에 띄어요.",
+      "sections": [
+        {
+          "heading": "무슨 연구야? 📋",
+          "body": "그동안 미세먼지 농도와 건강의 관계를 본 연구는 많았지만, 예보라는 정보를 알려주는 것 자체의 효과를 따진 연구는 드물었다고 해요. 연구팀은 2015~2019년 국민건강보험공단의 40세 이상 성인 응급 의료 이용 자료와 국립환경과학원의 미세먼지 예보 자료를 맞춰 봤어요.\n\n같은 지역, 같은 해, 같은 달에 미세먼지 농도가 비슷한데도 예보 발령 여부만 달랐던 날을 각각 1만 9698일씩 비교했어요."
+        },
+        {
+          "heading": "결과는 어땠어? 📉",
+          "body": "총 23만 7956건의 응급 의료 이용 사례를 분석했어요.\n\n- 전체 📉: 예보가 발령된 날은 응급실 방문, 응급실을 통한 입원, 응급 의료 이송 등을 합친 이용률이 2% 낮았어요.\n- '나쁨' 이상인 날 😷: 초미세먼지(PM2.5)가 ㎥당 36㎍ 이상인 날만 보면 감소 폭이 3%로 커졌어요.\n- 의료급여 수급권자 🧑‍🤝‍🧑: 예보가 발령된 날 응급 의료 이용이 12% 줄었어요.\n- 절감액 💰: 응급 의료비 절감 추정액은 연평균 7377만 달러(약 1000억 원)였어요.\n\n연구팀은 예보를 접한 시민들이 외출을 자제하거나 마스크를 쓰는 등 스스로 건강을 지키는 행동에 나서 응급 상황 위험이 낮아진 것으로 봤어요."
+        },
+        {
+          "heading": "우리한테 뭐가 달라져? 🤔",
+          "body": "연구팀은 공공 보건 정보를 알려주는 일이 취약계층의 건강을 지키고 소득 수준에 따른 건강 불평등을 줄이는 데도 도움이 될 수 있다고 설명했어요. 조주희 삼성서울병원 교수는 \"미세먼지 예보가 시민의 건강을 보호하고 응급의료비 부담을 줄이는 데 기여할 수 있음을 보여준다\"고 말했어요.\n\n조 교수는 미세먼지와 폭염 같은 위험으로부터 시민을 지키려면 예보와 함께 일상에서 취할 수 있는 행동을 구체적으로 안내하고, 실천을 돕는 지원도 필요하다고 제언했어요."
+        }
+      ],
+      "notes": [
+        {
+          "term": "의료급여 수급권자",
+          "desc": "소득이 적어 국가의 의료비 지원을 받는 사람들이에요."
+        }
+      ],
+      "one_line": "예보가 뜬 날 응급 의료 이용 2% 감소",
+      "image": "https://biz.chosun.com/resizer/v2/53SVM7HACFPAVHKD4CSYX4W2ZA.JPG?auth=44aa64a8acc4e0e6654bc83dfb51e13b2c35cb6b3595a8f7770f0f81d1d1b8f4&width=1200&height=630&smart=true",
+      "emoji": "🌫️",
+      "source_site": "조선비즈",
+      "original_title": "“미세먼지 예보, 응급 의료비 연간 1000억원 줄인다”",
+      "link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/21/N7LHJRNXQ5CLNCIMPDOQXDB3QE/",
+      "sources": [],
+      "read_minutes": 2
+    },
+    {
+      "id": "2026-12-22-3",
+      "type": "daily",
+      "title": "오픈AI가 100만 달러 현상금 수학 난제 'BSD 추측'의 핵심을 증명했다고? 🧮🤖",
+      "field": "기술·AI",
+      "lead": "오픈AI가 60여 년간 풀리지 않은 수학 난제 'BSD 추측'의 핵심 명제를 AI로 증명했다고 발표하고, 19일(현지 시각) 약 900쪽 분량의 논문을 깃허브에 공개했어요. 앤드루 서덜랜드 MIT 수학과 선임 연구원은 오픈AI의 수학 명제 5개에 대한 해법을 독립 검증해 40개 항목이 모두 통과했다고 20일 밝혔어요. 앞서 [[올해 최고의 과학 성과로 꼽힌 AI 수학|2026-12-21-2]] 흐름을 잇는 소식이지만, 아직 공식 인정을 받은 건 아니에요.",
+      "sections": [
+        {
+          "heading": "BSD 추측이 뭐야? 🧩",
+          "body": "타원곡선에 관한 문제로, 미국 클레이수학연구소가 2000년 꼽은 7대 밀레니엄 난제 중 하나예요. 해결하면 상금 100만 달러(약 13억 4000만 원)가 걸려 있어요. 타원곡선은 'y²=x³-x'처럼 두 변수가 들어간 삼차방정식으로 나타내요.\n\n1960년대 영국 수학자 브라이언 버치와 피터 스위너턴다이어는 컴퓨터로 여러 타원곡선의 해를 계산하다 규칙을 발견했어요. 'L함수'라는 특수한 함수를 분석하면 해를 일일이 찾지 않고도 해가 유한한지 무한한지 알 수 있다는 것이 BSD 추측이에요."
+        },
+        {
+          "heading": "오픈AI는 뭘 증명했어? 📄",
+          "body": "오픈AI는 정수나 분수로 나타낼 수 있는 모든 타원곡선에서 BSD 추측의 핵심 명제가 성립함을 증명했다고 밝혔어요. 증명에 논리 오류가 있는지 확인할 수 있는 코드도 함께 공개했어요. 다만 해가 가진 더 세부적인 성질까지 모두 밝히지는 못했다고 해요.\n\n클레이수학연구소는 아직 이 문제를 미해결 난제로 분류하고 있어요. 상금을 받으려면 연구 결과가 적격 매체에 발표된 뒤 최소 2년간 국제 수학계의 검증을 거쳐야 하거든요."
+        },
+        {
+          "heading": "암호에도 영향이 있어? 🔐",
+          "body": "타원곡선은 비트코인 거래 인증과 인터넷 통신 보안에 쓰이는 타원곡선 암호의 바탕이에요. 하지만 이 암호는 '곡선 위 점을 여러 번 더한 횟수를 알아내기 어렵다'는 성질에 기대고 있어, BSD 추측과는 다른 문제예요.\n\n사이언티픽 아메리칸은 직접적인 영향은 아직 불분명하다고 분석했어요. 천정희 서울대 교수도 증명한다고 당장 암호가 풀리는 건 아니지만 타원곡선에 대한 이해가 깊어진다는 점에서 의미가 있다고 설명했어요. AI가 증명 과정에서 쓴 새 수학 도구가 훗날 암호 기술에 영향을 줄 가능성도 언급됐어요."
+        }
+      ],
+      "notes": [
+        {
+          "term": "타원곡선 암호(ECC)",
+          "desc": "타원곡선 위 점들의 덧셈 연산을 이용한 암호 방식이에요."
+        }
+      ],
+      "one_line": "900쪽 증명, MIT 연구원이 40개 항목 검증",
+      "image": "https://biz.chosun.com/resizer/v2/GI3DCYZQMU2TSZLBHAYWENRYMY.jpg?auth=4120e860ba6c944e74474d77e9f2c43ce44433f33c30ac42ad344ab1417077bb&width=1200&height=630&smart=true",
+      "emoji": "🧮",
+      "source_site": "조선비즈",
+      "original_title": "오픈AI, 13억원 걸린 난제 또 증명… 암호에 쓰이는 ‘타원곡선’ 규칙 밝혀",
+      "link": "https://biz.chosun.com/science-chosun/science/2026/12/21/Q7MWX3I6QBFH7AMPIPDC2QFZR4/",
+      "sources": [],
+      "read_minutes": 2
+    }
+  ],
+  "more": [
+    {
+      "site": "동아사이언스",
+      "title": "물 마시자마자 갈증 해소되는 원리 170년 만에 韓 연구팀이 규명",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YQ2lZSXJhYzRrYnhiLUQtSVJmOGg2WjdyVVh1VFJvQ0JQWkVsX3NNRUxDdWtESF85bXFzWUhURjJ6ODdTTUx4ZWo1Rm5yOEMtb0MyRA?oc=5"
+    },
+    {
+      "site": "동아사이언스",
+      "title": "희귀 입자 '테트라쿼크' 3종 동시 발견",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GdktxY2Zjc3JfUWxDblJuLUtjU1E1NGhDSTZPT0lRWFZ4WkVCSzJSNlRRWU5KMXJEZHkyVTJkS242RUtXSm9keXR6MEt2YUsxbm10eQ?oc=5"
+    },
+    {
+      "site": "동아사이언스",
+      "title": "'겨울잠' 잔 인간 사례 보고…체온 31℃로 떨어졌다 회복",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WYmp2SjJOclJCWWtuQnd0aGEzS2luX2Y1aG9BQlNYWmJTOExRR2lhbmdXSlhMSmhCb0FmRGdHTzRrbjF3ZF9rMDEzVmFWWmpVMklCMg?oc=5"
+    },
+    {
+      "site": "YTN 사이언스",
+      "title": "엘니뇨의 한반도 영향 달라졌다...겨울철 고온·강수 증가 뚜렷",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdlRtUldoUldEXzJvTDQxUDBQdzNvQUtlWkwteTZicGhOUGlQcGltVTBzOWJPbzJJd1ZnVV90cUJFT28yYk03TlFpTVQ4Y3dYQ29PUjdaZU9tbVdDeTNxSUdWaXY1dGZMWFJxOFBMbUZ2T2NhMzhHZkZpaW9ZUlIzMWwzTkFONWQ2UHByNHU5RlFpcHM?oc=5"
+    },
+    {
+      "site": "YTN 사이언스",
+      "title": "세계 최초 중수로 원전 해체 연구시설, 경주에 문 열어",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOUpjTVF2QkhCUlZIUWJnVGpyYnlaam9XcjBCVEkyUkZUWTUzS0RWQzBYVHlKV1NYTUtxaml6VE5aRGtpSWZSY3ZsSU5PS2FBa04tTGhLNW9zVUhCbXpJM0VWRFZOZGp2QTQtRjc0VFQ4SkZ4VE9HYTM0M1ZaOUVWeV9qTmk3OVhoNmJxbg?oc=5"
+    },
+    {
+      "site": "YTN 사이언스",
+      "title": "\"내년, 역사상 가장 더워...곳곳 재앙 덮칠 것\"",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc0NBeGU0Q1VCZWNVWVN4SXVHeTJWdW52NEd4RlN1REhzR2tkaGNhR1hKQ0NHNkVUdTNHMXlkODNjTWJUZW8tMV9oNWVXOEpNZjZreVdwLWd3aDlucWt6LXFpblZvdm1RbFVhdmxKSmlZMGRITTBmc010T2p6VmJKTF96TzI?oc=5"
+    }
+  ]
+}
