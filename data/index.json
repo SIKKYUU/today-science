@@ -139,6 +139,10 @@
     {
       "date": "2026-12-30",
       "edition": "weekday"
+    },
+    {
+      "date": "2026-12-31",
+      "edition": "weekday"
     }
   ]
 }
