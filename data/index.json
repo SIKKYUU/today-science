@@ -147,6 +147,10 @@
     {
       "date": "2027-01-01",
       "edition": "weekday"
+    },
+    {
+      "date": "2027-01-02",
+      "edition": "weekend"
     }
   ]
 }
